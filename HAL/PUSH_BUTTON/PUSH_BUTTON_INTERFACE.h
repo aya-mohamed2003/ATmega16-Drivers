@@ -1,0 +1,32 @@
+/*
+ * PUSH_BUTTON_INTERFACE.h
+ *
+ * Created: 2/29/2024 1:54:59 PM
+ *  Author: m
+ */ 
+
+
+#ifndef PUSH_BUTTON_INTERFACE_H_
+#define PUSH_BUTTON_INTERFACE_H_
+
+#include "STD_TYPES.h"
+#include "DIO_INTERFACE.h"
+
+
+#define PUSH_BUTTON_STOP PA0
+#define PUSH_BUTTON_FORWORD PA1
+#define PUSH_BUTTON_BACKWORD PA2
+#define PUSH_BUTTON_RIGHT PA3
+#define PUSH_BUTTON_LEFT PA4
+
+
+void PUSH_BUTTONS_INIT (void);
+//uint8 PUSH_BUTTONS_STATE(uint8 PUSH_BUTTON_NO); 
+
+
+
+
+
+
+
+#endif /* PUSH_BUTTON_INTERFACE_H_ */

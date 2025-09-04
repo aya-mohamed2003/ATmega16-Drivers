@@ -1,0 +1,23 @@
+	/*
+ * PUSH_BUTTON_PROGRAMM.c
+ *
+ * Created: 2/29/2024 1:52:10 PM
+ *  Author: m
+ */ 
+	#include "PUSH_BUTTON_INTERFACE.h"
+
+void PUSH_BUTTONS_INIT (void){
+	
+PinMode(PUSH_BUTTON_STOP,INPUT);	
+PinMode(PUSH_BUTTON_FORWORD,INPUT);	
+PinMode(PUSH_BUTTON_BACKWORD,INPUT);
+PinMode(PUSH_BUTTON_RIGHT,INPUT);
+PinMode(PUSH_BUTTON_LEFT,INPUT);
+		
+}
+
+
+
+
+	
+
